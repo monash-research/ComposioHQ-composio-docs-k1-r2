@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "---Get Started---",
+    "index",
+    "quickstart",
+    "providers",
+    "---Core Concepts---",
+    "users-and-sessions",
+    "authentication",
+    "tools-and-toolkits",
+    "---Getting Started---",
+    "configuring-sessions",
+    "authenticating-users",
+    "toolkits",
+    "---Guides---",
+    "white-labeling-authentication",
+    "managing-multiple-connected-accounts",
+    "using-custom-auth-configuration",
+    "---Features---",
+    "triggers",
+    "cli",
+    "single-toolkit-mcp",
+    "---Direct Tool Execution Guides---",
+    "tools-direct",
+    "auth-configuration",
+    "---Resources---",
+    "debugging-info",
+    "migration-guide",
+    "troubleshooting"
+  ]
+}
